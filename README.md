@@ -14,6 +14,10 @@ ToF distance app for the M5Stack StopWatch (C152): reads an M5Stack Unit Mini To
 
 Grove port: M5Stack Unit Mini ToF-90 (VL53L0X). The app powers the Grove port on open and releases it on close.
 
+## Screenshots
+
+<img src="screenshots/tof.png" width="230" alt="ToF 90: 423 mm with range gauge">
+
 ## What is in this repo
 
 ```
